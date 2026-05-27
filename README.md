@@ -6,17 +6,6 @@
 
 > 这个流程只适合低频、相关、可解释来源的开发者触达。GitHub Star 不等于订阅同意，因此必须保留邮箱来源、控制频率，并提供清晰退订方式。
 
-## 参考文档
-
-- Aurora SendCloud Docs: https://www.aurorasendcloud.com/docs/
-- Dashboard: https://www.aurorasendcloud.com/web/#/dashborad
-- Address List: https://docs.aurorasendcloud.com/docs/address
-- Email Template: https://docs.aurorasendcloud.com/docs/email-template
-- Campaigns: https://docs.aurorasendcloud.com/docs/campaigns
-- Tracking: https://docs.aurorasendcloud.com/docs/tracking
-- Unsubscribe: https://docs.aurorasendcloud.com/docs/unsubscribe
-- Statistics: https://docs.aurorasendcloud.com/docs/statistics
-
 ## 使用场景
 
 当一个新项目需要第一批开发者用户时，可以选择主题相近的 GitHub 仓库，获取这些仓库的 Star 用户，从公开资料中整理可联系邮箱，再通过 Aurora SendCloud 发送项目进展邮件。
@@ -479,4 +468,13 @@ Marketing -> Campaign -> Reports
 - [ ] 处理退订、回复和无效邮箱
 - [ ] 根据来源仓库、标签和点击数据优化下一批
 
+## 参考文档
 
+- Aurora SendCloud Docs: https://www.aurorasendcloud.com/docs/
+- Dashboard: https://www.aurorasendcloud.com/web/#/dashborad
+- Address List: https://docs.aurorasendcloud.com/docs/address
+- Email Template: https://docs.aurorasendcloud.com/docs/email-template
+- Campaigns: https://docs.aurorasendcloud.com/docs/campaigns
+- Tracking: https://docs.aurorasendcloud.com/docs/tracking
+- Unsubscribe: https://docs.aurorasendcloud.com/docs/unsubscribe
+- Statistics: https://docs.aurorasendcloud.com/docs/statistics
